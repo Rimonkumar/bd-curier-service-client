@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import "tailwindcss";
+
+@plugin "daisyui" {
+  themes: light --default;
+}
+
+@plugin "daisyui/theme" {
+  name: "light";
+  default: true;
+
+  --color-primary: #067A87;
+  --color-secondary: #94C6CB;
+  --color-accent: #067A87;
+
+  --color-base-100: rgba(234, 236, 237, 1);
+  
+
+  --color-neutral: #0B0B0B;
+}
+
+* {
+  font-family: "Urbanist", sans-serif;
+}
+
+.active {
+  @apply bg-base-100 text-neutral;
+}
+
+
+/* .font-urbanist {
+  font-family: "Urbanist", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+} */
